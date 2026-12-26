@@ -1,0 +1,1 @@
+import{c as e}from"./pose-C0XY-xZH.js";var t={view:20,pitch:6,frames:[{pose:e(112,{armA:[2,8],outA:[18,14],head:0}),caption:``}]};export{t as STANDING};
